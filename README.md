@@ -335,9 +335,7 @@ The Heart Disease Prediction API is successfully deployed
 on Render using Docker.
 
 - [Live API](https://fastapi-docker-deployment-1.onrender.com)
-- [Swagger Documentation](https://fastapi-docker-deployment-1.onrender.com/docs)
-- [Health Check](https://fastapi-docker-deployment-1.onrender.com/health)
-- [Model Information](https://fastapi-docker-deployment-1.onrender.com/info)
+
 
 ## Potential Use Cases
 
