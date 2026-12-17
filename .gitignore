@@ -1,0 +1,5 @@
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+# NOTE: model/heart_model.joblib is intentionally committed (Render builds from the repo)
