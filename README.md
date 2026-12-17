@@ -12,6 +12,13 @@ The application is containerized using Docker and configured for cloud deploymen
 
 > **Disclaimer:** This project is developed for educational and demonstration purposes only. It is not a medical device and must not be used for medical diagnosis or treatment decisions.
 
+## Live Deployment
+
+The Heart Disease Prediction API is successfully deployed
+on Render using Docker.
+
+- [Live API](https://fastapi-docker-deployment-1.onrender.com)
+
 <img width="539" height="439" alt="image" src="https://github.com/user-attachments/assets/2433aadc-7196-4f76-b032-5c2ba1b44bb0" />
 
 
@@ -329,12 +336,7 @@ The Docker configuration automatically uses the `PORT` environment variable prov
 
 Once deployed, the API can be accessed remotely through the generated service URL.   
 
-## Live Deployment
 
-The Heart Disease Prediction API is successfully deployed
-on Render using Docker.
-
-- [Live API](https://fastapi-docker-deployment-1.onrender.com)
 
 
 ## Potential Use Cases
