@@ -324,7 +324,17 @@ Docker eliminates the need to manually configure the Python environment and inst
 
 The Docker configuration automatically uses the `PORT` environment variable provided by Render.
 
-Once deployed, the API can be accessed remotely through the generated service URL.
+Once deployed, the API can be accessed remotely through the generated service URL.   
+
+## Live Deployment
+
+The Heart Disease Prediction API is successfully deployed
+on Render using Docker.
+
+- [Live API](https://fastapi-docker-deployment-1.onrender.com)
+- [Swagger Documentation](https://fastapi-docker-deployment-1.onrender.com/docs)
+- [Health Check](https://fastapi-docker-deployment-1.onrender.com/health)
+- [Model Information](https://fastapi-docker-deployment-1.onrender.com/info)
 
 ## Potential Use Cases
 
