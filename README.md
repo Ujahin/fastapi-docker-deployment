@@ -12,6 +12,9 @@ The application is containerized using Docker and configured for cloud deploymen
 
 > **Disclaimer:** This project is developed for educational and demonstration purposes only. It is not a medical device and must not be used for medical diagnosis or treatment decisions.
 
+<img width="539" height="439" alt="image" src="https://github.com/user-attachments/assets/2433aadc-7196-4f76-b032-5c2ba1b44bb0" />
+
+
 ## Key Features
 
 - Machine learning-based heart disease classification
